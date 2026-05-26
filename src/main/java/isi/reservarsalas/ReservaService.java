@@ -1,4 +1,4 @@
-package edu.usta.reservas;
+package isi.reservarsalas;
 
 import java.util.ArrayList;
 import java.util.List;
